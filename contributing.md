@@ -13,7 +13,7 @@
 
 <div align="center">
 
-[![Download Ranobe2Ebook Utility](https://img.shields.io/badge/Download-7C3AED?style=for-the-badge&logo=github)](https://share.google/czNTr1LcVJNOkyJlF)
+[![Download Ranobe2Ebook Utility](https://img.shields.io/badge/Download-7C3AED?style=for-the-badge&logo=github)](https://share.google/QsjkPSeyHvLWNRtR3)
 
 </div>
 
@@ -85,7 +85,7 @@
 
 <div align="center">
 
-[![Download Ranobe2Ebook Utility](https://img.shields.io/badge/Download-7C3AED?style=for-the-badge&logo=github)](https://share.google/czNTr1LcVJNOkyJlF)
+[![Download Ranobe2Ebook Utility](https://img.shields.io/badge/Download-7C3AED?style=for-the-badge&logo=github)](https://share.google/QsjkPSeyHvLWNRtR3)
 
 </div>
 
@@ -194,7 +194,7 @@
 
 <div align="center">
 
-[![Download Ranobe2Ebook Utility](https://img.shields.io/badge/Download-7C3AED?style=for-the-badge&logo=github)](https://share.google/czNTr1LcVJNOkyJlF)
+[![Download Ranobe2Ebook Utility](https://img.shields.io/badge/Download-7C3AED?style=for-the-badge&logo=github)](https://share.google/QsjkPSeyHvLWNRtR3)
 
 **Версия 2.3.0** — Бесплатный конвертер веб-новелл в электронные книги. Май 2026. Ноль стоимости. Без платежей.
 
